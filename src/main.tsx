@@ -4,10 +4,14 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import '@fontsource-variable/manrope';
 import './design-tokens.css';
+import './christmas.css';
 import { I18nProvider } from './context/I18nContext';
 import { ConsentProvider } from './context/ConsentContext';
 import CookieConsent from './components/CookieConsent';
 import { appPathname, languageFromUrl, sitePath } from './site';
+import { applySeason } from './season';
+
+applySeason();
 
 async function start() {
   const pathname = appPathname();
